@@ -1,8 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  output: "export",
+  basePath: "/auranova",
+  trailingSlash: true,
   images: {
-    unoptimized: false,
+    unoptimized: true,
   },
 };
 

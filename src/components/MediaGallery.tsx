@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Film, Play, Volume2, X, CheckCircle2 } from "lucide-react";
 import { GALLERY_ITEMS, type GalleryItem } from "@/data/gallery";
+import { withBasePath } from "@/config/site";
 
 export function MediaGallery() {
   const [selectedItem, setSelectedItem] = useState<GalleryItem | null>(null);
@@ -46,8 +47,8 @@ export function MediaGallery() {
               <div className="relative aspect-[9/16] w-full rounded-xl overflow-hidden bg-charcoal">
                 {hasVideo ? (
                   <video
-                    src={item.videoSrc}
-                    poster={item.posterSrc}
+                    src={item.videoSrc ? withBasePath(item.videoSrc) : undefined}
+                    poster={item.posterSrc ? withBasePath(item.posterSrc) : undefined}
                     controls={isPlaying}
                     playsInline
                     preload="metadata"
