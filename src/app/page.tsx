@@ -3,6 +3,7 @@ import { Hero } from "@/components/Hero";
 import { AudiovisualPillar } from "@/components/AudiovisualPillar";
 import { CrmAutomationSection } from "@/components/CrmAutomationSection";
 import { RivieraMayaSection } from "@/components/RivieraMayaSection";
+import { MediaGallery } from "@/components/MediaGallery";
 import { MeetingCta } from "@/components/MeetingCta";
 import { Footer } from "@/components/Footer";
 
@@ -15,6 +16,7 @@ export default function HomePage() {
         <AudiovisualPillar />
         <CrmAutomationSection />
         <RivieraMayaSection />
+        <MediaGallery />
         <MeetingCta />
       </main>
       <Footer />

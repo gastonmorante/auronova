@@ -43,7 +43,7 @@ export function MeetingCta() {
   return (
     <section
       id="agendar"
-      className="bg-surface py-section px-md sm:px-lg border-t border-outline-subtle"
+      className="bg-surface-alt py-section px-md sm:px-lg border-t border-outline-subtle"
     >
       <div className="max-w-5xl mx-auto bg-charcoal text-on-charcoal rounded-2xl p-lg sm:p-xl md:p-2xl shadow-lg">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-xl items-center">

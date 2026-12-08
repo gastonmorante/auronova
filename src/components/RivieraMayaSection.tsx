@@ -1,5 +1,4 @@
 import { Building2, MapPin, Trees } from "lucide-react";
-import { MediaGallery } from "./MediaGallery";
 
 export function RivieraMayaSection() {
   return (
@@ -96,9 +95,6 @@ export function RivieraMayaSection() {
             </div>
           </article>
         </div>
-
-        {/* 9:16 Vertical Gallery */}
-        <MediaGallery />
       </div>
     </section>
   );

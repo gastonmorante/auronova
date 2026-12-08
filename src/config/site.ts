@@ -16,6 +16,9 @@ export const WHATSAPP_NUMBER =
 
 export const SITE_URL = "https://negocioup.com.mx";
 
+export const DRIVE_FOLDER_URL =
+  "https://drive.google.com/drive/folders/1saNIgcu8Uqk3pXZoDV0blhxrxy0Xan_S";
+
 export const BRAND_ASSETS = {
   negocioupLogo: withBasePath("/logo.png"),
   auraNovaLogo: withBasePath("/aura-nova-logo.png"),
